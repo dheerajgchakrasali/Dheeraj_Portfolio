@@ -1,38 +1,456 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Dheeraj G Chakrasali, multidisciplinary electronics, embedded systems and product development engineer.">
-<meta name="theme-color" content="#f7f8f6">
-<title>Dheeraj G Chakrasali | Engineering Portfolio</title>
-<link rel="stylesheet" href="style.css">
-
-</head>
-<body>
-<header><nav class="wrap"><a class="brand" href="#home">DHEERAJ <span>G CHAKRASALI</span></a><div class="navlinks"><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#mentoring">Mentoring</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
-<main>
-<div class="wrap hero" id="home"><div><div class="eyebrow">Electronics · Embedded Systems · Product Development · R & D</div><h1>Building ideas into <em>complete systems.</em></h1><p class="lead">I’m Dheeraj, an electronics and embedded systems engineer who works across hardware, firmware, backend services and connected applications to bring practical products together.</p><div class="actions"><a class="btn primary" href="#projects">Explore projects ↗</a><a class="btn" href="Dheeraj_Resume.pdf" download>Download resume ↓</a></div></div><div class="hero-card"><div class="stack"><div class="stack-row"><b>Hardware</b><span>Electronics, PCB and prototypes</span></div><div class="stack-row"><b>Firmware</b><span>Embedded control and connectivity</span></div><div class="stack-row"><b>Backend</b><span>APIs, data and application logic</span></div><div class="stack-row"><b>Interface</b><span>Dashboards and user workflows</span></div></div><div class="hero-meta">A multidisciplinary engineering practice · Bengaluru, India</div></div></div>
-<section id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">Profile</div><h2>Engineering across disciplines</h2></div><p>I enjoy research-led engineering and turnkey development, carrying ideas from early investigation through design, integration and working prototypes.</p></div><div class="about-grid"><div class="panel"><p>My work spans embedded hardware design, custom PCBs, firmware integration, industrial communication and application software. At Kraya Tech, I contribute to complete product development, connecting device hardware with AI services, monitoring platforms and operator interfaces.</p><p>At PES University, I mentored students in project development and research, including work on a patent application that is currently pending. At Kraya Tech, I guide interns through building and testing engineering solutions.</p></div><div class="facts"><div class="fact"><strong>End-to-end</strong><span>Hardware through application layer</span></div><div class="fact"><strong>Embedded</strong><span>Firmware, interfaces and validation</span></div><div class="fact"><strong>Software</strong><span>Desktop tools, APIs and dashboards</span></div><div class="fact"><strong>Research</strong><span>Applied machine learning systems</span></div></div></div></div></section>
-<section id="capabilities"><div class="wrap"><div class="section-head"><div><div class="kicker">Capabilities</div><h2>Technical capabilities</h2></div><p>Core areas across my engineering work.</p></div><div class="skills"><div class="skill"><h3>Electronics & PCB</h3><p>Component selection, schematic design, PCB layout, power circuits, bring-up and validation.</p></div><div class="skill"><h3>Embedded systems & firmware</h3><p>Microcontroller systems, peripheral integration, firmware development, connectivity and debugging.</p></div><div class="skill"><h3>Software & backend</h3><p>Python applications, REST endpoints, local data storage, service integration and desktop software.</p></div><div class="skill"><h3>Web dashboards</h3><p>Browser based monitoring interfaces, charts, operator workflows and responsive project UIs.</p></div><div class="skill"><h3>AI & machine learning</h3><p>Speech and language model integration, computer vision classification and prediction experiments.</p></div><div class="skill"><h3>Mechanical design & fabrication</h3><p>Enclosure and component design, CAD modelling and 3D printing for functional prototypes.</p></div><div class="skill"><h3>Testing & documentation</h3><p>Hardware debugging, functional checks, validation notes, user guidance and deployment documentation.</p></div></div><div class="panel" style="margin-top:14px"><b>Microcontroller Platforms & Embedded Ecosystem</b><p style="margin:7px 0 0">I have developed with ESP32-family devices, ESP32-CAM, ATmega328P, ARM Cortex-M, STM32 and NXP platforms, adapting the hardware to each project’s needs.</p></div><div class="panel" style="margin-top:14px"><div class="kicker">How I work</div><p style="margin:7px 0 0">I adapt quickly to new tools and changing requirements, communicate clearly with teammates and stakeholders, and pay close attention to details that affect reliability. I enjoy untangling difficult problems, exploring fresh approaches and helping a team move from an initial idea to a working result.</p></div></div></section>
-<section id="projects"><div class="wrap"><div class="section-head"><div><div class="kicker">Professional projects</div><h2>Product development at Kraya Tech</h2></div><p>Selected products and engineering systems developed at Kraya Tech.</p></div><div class="project-list">
-<article class="project"><div class="project-aside"><div class="status">Kraya Tech · Product</div><small>AI-enabled device</small></div><div><h3>AI Story Box</h3><p>A voice-driven storytelling product combining custom embedded hardware with a server-based speech and generative AI pipeline. The device captures audio, sends it for transcription and story generation, then streams spoken playback.</p><div class="tags"><span class="tag">Custom PCB</span><span class="tag">ESP32</span><span class="tag">I²S audio</span><span class="tag">FastAPI</span><span class="tag">Whisper · Llama · Piper</span></div><div class="project-detail">Work spans microphone and speaker integration, power and charging electronics, firmware connectivity, device provisioning and backend integration.</div></div></article>
-<article class="project"><div class="project-aside"><div class="status">Kraya Tech · Air Force</div><small>Fault Information System</small></div><div><h3>Workstation Fault Monitoring System</h3><p>A 32-workstation fault monitoring and acknowledgement system for Air Force Chimney Hills. Hardware nodes report events to a local web application, where operators can monitor status, manage alarms and review incident history.</p><div class="tags"><span class="tag">ATmega328P nodes</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">Live dashboard</span><span class="tag">Custom interface hardware</span></div><div class="project-detail">The software includes event logging, user workflows, graphs and CSV export. Dashboard state follows device confirmation so it reflects reported hardware actions.</div></div></article>
-<article class="project"><div class="project-aside"><div class="status">Kraya Tech · Air Force</div><small>Industrial monitoring</small></div><div><h3>DG Monitoring & Predictive Analysis</h3><p>A web based diesel generator monitoring platform for multi-generator installations. It polls controller data over Modbus TCP, stores historical readings, evaluates threshold alarms and presents generator status through browser dashboards.</p><div class="tags"><span class="tag">Modbus TCP</span><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Analytics</span><span class="tag">Web dashboard</span></div><div class="project-detail">The system brings together trend analysis, alarm acknowledgement and reset workflows, runtime status and data export. Built as a pilot-stage implementation, with further hardening planned for deployment.</div></div></article>
-<article class="project"><div class="project-aside"><div class="status">Kraya Tech · Air Force</div><small>Development build</small></div><div><h3>Earth Infrastructure Improvement System (EIIS)</h3><p>An online earth resistance monitoring and control system concept with a local dashboard, measurement history, alarm handling and threshold-driven treatment control.</p><div class="tags"><span class="tag">FastAPI</span><span class="tag">Modbus TCP</span><span class="tag">SQLite</span><span class="tag">Monitoring UI</span><span class="tag">Windows application</span></div><div class="project-detail">The development build includes simulated Modbus validation, authentication, local data management and a monitoring dashboard. Physical equipment validation is a next step.</div></div></article>
-</div></div></section>
-<section id="research"><div class="wrap"><div class="section-head"><div><div class="kicker">Applied research</div><h2>Cocoon sorting research</h2></div><p>Applied research developed with PES University for the Central Silk Board.</p></div><div class="project-list">
-<article class="project"><div class="project-aside"><div class="status">PES University · Central Silk Board</div><small>IEEE 3ICT · 2024</small></div><div><h3>Real-Time Silkworm Cocoon Segregator</h3><p>An ESP32-CAM based embedded vision system using Edge ML (MobileNetV2-FOMO) to classify oval and dumbbell shaped cocoons for automated segregation.</p><div class="tags"><span class="tag">Computer vision</span><span class="tag">Edge ML</span><span class="tag">ESP32-CAM</span><span class="tag">Embedded automation</span></div><div class="project-detail"><a href="https://ieeexplore.ieee.org/document/10824321" target="_blank" rel="noopener">View 3ICT paper on IEEE Xplore ↗</a></div></div></article>
-<article class="project"><div class="project-aside"><div class="status">PES University · Central Silk Board</div><small>IEEE NMITCON · 2025</small></div><div><h3>Low-Cost Cocoon Sorting Machine</h3><p>A multi-sensor sorting prototype using decision tree and neural network models with embedded camera and sensing hardware to identify defective cocoons, including double, flimsy, uzi and stained classes.</p><div class="tags"><span class="tag">Machine learning</span><span class="tag">Decision tree</span><span class="tag">Neural network</span><span class="tag">ESP32 family</span><span class="tag">Multi-sensor system</span></div><div class="project-detail">This work received the Best Paper Award at NMITCON 2025. <a href="https://ieeexplore.ieee.org/document/11188162" target="_blank" rel="noopener">View NMITCON paper on IEEE Xplore ↗</a></div></div></article>
-<article class="project"><div class="project-aside"><div class="status">Accepted · ICCCMLA 2026</div><small>Central Silk Board · PES University</small></div><div><h3>Design and Development of a Decision Tree Classifier-based Cocoon Sorting System</h3><p>A low-cost, real-time cocoon sorting system using a decision tree classifier deployed on an ESP32. The paper describes classification of good and defective cocoons to support sorting at reeling centres.</p><div class="tags"><span class="tag">Accepted for publication</span><span class="tag">Decision tree</span><span class="tag">ESP32</span><span class="tag">Real-time sorting</span></div><div class="project-detail">The paper reports a build cost of $180, 593 ms classification time per cocoon and peak recognition accuracy of 100%. The IEEE Xplore listing is pending. <a href="Published Paper/ICCCMLA-26 Design_and_Development_of_a_Decision_Tree_Classifier-based_Cocoon_Sorting_System.pdf" target="_blank" rel="noopener">Read accepted paper (PDF) ↗</a></div></div></article>
-</div></div></section>
-<section id="hobby"><div class="wrap"><div class="section-head"><div><div class="kicker">Personal work</div><h2>Hobby projects</h2></div><p>Independent projects developed for exploration and learning.</p></div><div class="project-list">
-<article class="project"><div class="project-aside"><div class="status">Hobby · Software</div><small>Machine learning</small></div><div><h3>Crop Yield Prediction</h3><p>A Streamlit application for exploring crop yield estimates from regional agricultural data. The project includes data preparation and separate Random Forest, Linear Regression, Gradient Boosting and ANN model training flows, plus a comparison UI.</p><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">Pandas</span></div></div></article>
-<article class="project"><div class="project-aside"><div class="status">Hobby · Desktop</div><small>Music reactive lighting</small></div><div><h3>Sweety Automation for Rooms & Labs</h3><p>A voice-controlled room and lab automation system built as a local alternative to cloud voice assistants. Instead of saying “Hey Alexa,” I use the custom “Hey Sweety” wake word to control lighting and connected functions. Music-reactive lighting is one feature within the wider automation system.</p><div class="tags"><span class="tag">Wake-word voice control</span><span class="tag">MCU-based hardware</span><span class="tag">Isolated MOSFET drivers</span><span class="tag">Room & lab automation</span><span class="tag">Music sync</span></div></div></article>
-</div></div></section>
-<section id="mentoring"><div class="wrap"><div class="section-head"><div><div class="kicker">Mentoring</div><h2>Helping teams build confidence</h2></div><p>I enjoy making engineering knowledge practical and approachable.</p></div><div class="panel"><p>I have mentored students at PES University on project development and research work, including involvement in a patent application that is currently pending. At Kraya Tech, I support interns as they build and test engineering solutions. My approach is hands-on: clarify the problem, work through design choices together, and learn from the prototype.</p></div></div></section><section id="experience"><div class="wrap"><div class="section-head"><div><div class="kicker">Background</div><h2>Experience & education</h2></div><p>Professional history and education across embedded hardware, firmware and product development.</p></div><div class="timeline"><div class="panel"><div class="role"><h3>Embedded Systems Engineer</h3><div class="org">Kraya Tech · Bengaluru · Feb 2026 – Present</div><p>End-to-end embedded and AI-enabled product development, hardware architecture, custom PCBs, firmware integration and validation.</p></div></div><div class="panel"><div class="role"><h3>Research Assistant</h3><div class="org">CORI · Apr 2024 – Feb 2026</div><p>Embedded hardware solutions, prototype PCB development, interface validation and technical documentation.</p></div></div><div class="panel"><div class="role"><h3>Graduate Apprentice Trainee</h3><div class="org">Bharat Electronics Limited · Jan 2023 – Jan 2024</div><p>Embedded hardware development, system integration, testing and documentation for Smart City and Homeland Security product environments.</p></div></div><div class="panel"><div class="role"><h3>Embedded Engineer Trainee</h3><div class="org">MifraTech · Jan 2022 – Apr 2022</div><p>Embedded circuits, power supplies, PCB support, board bring-up, debugging and functional testing.</p></div></div></div><div class="education"><div class="edu"><b>B.E. · Electronics and Communication Engineering</b><span>Sai Vidya Institute of Technology · 2022</span></div><div class="edu"><b>PG Diploma · K-VLSI</b><span>IIIT Bangalore · 2024</span></div></div></div></section>
-<section id="contact"><div class="wrap"><div class="section-head"><div><div class="kicker">Contact</div><h2>Let’s talk engineering.</h2></div><p>For embedded systems, electronics, product development and software integration opportunities.</p></div><div class="contact"><div class="contact-box"><h3>Get in touch</h3><p>I’m interested in engineering roles and collaborations involving embedded systems and complete product development.</p><div class="contact-links"><a class="btn primary" href="mailto:dheerajgchakrasali@gmail.com">Email Dheeraj ↗</a><a class="btn" href="Dheeraj_Resume.pdf" download>Resume PDF ↓</a></div></div><div class="panel"><h3>Professional profile</h3><p class="contact-meta">LinkedIn: <b>dheerajgchakrasali</b></p><p class="contact-meta">Bengaluru, India</p></div></div></div></section>
-</main><footer><div class="wrap">© <span id="year"></span> Dheeraj G Chakrasali · Electronics, Embedded Systems & Product Development <span class="ai-note">AI-built webpage</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
-
-
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dheeraj G Chakrasali, multidisciplinary electronics, embedded systems and product development engineer.">
+    <meta name="theme-color" content="#f7f8f6">
+    <title> Dheeraj G Chakrasali | Engineering Portfolio 
+    </title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <nav class="wrap"><a class="brand" href="#home"> DHEERAJ <span> G CHAKRASALI </span></a>
+        <div class="navlinks"><a href="#about"> About </a><a href="#capabilities"> Capabilities </a><a href="#projects"> Projects </a><a href="#research"> Research </a><a href="#mentoring"> Mentoring </a><a href="#experience"> Experience </a><a href="#contact"> Contact </a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="wrap hero" id="home">
+        <div>
+          <div class="eyebrow"> Electronics · Embedded Systems · Product Development 
+          </div>
+          <h1> Building ideas into <em> complete systems. </em>
+          </h1>
+          <p class="lead"> I’m Dheeraj, an electronics and embedded systems engineer who works across hardware, firmware, backend services and connected applications to bring practical products together. 
+          </p>
+          <div class="actions"><a class="btn primary" href="#projects"> Explore projects ↗ </a><a class="btn" href="Dheeraj_Resume.pdf" download> Download resume ↓ </a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stack">
+            <div class="stack-row"><b> Hardware </b><span> Electronics, PCB and prototypes </span>
+            </div>
+            <div class="stack-row"><b> Firmware </b><span> Embedded control and connectivity </span>
+            </div>
+            <div class="stack-row"><b> Backend </b><span> APIs, data and application logic </span>
+            </div>
+            <div class="stack-row"><b> Interface </b><span> Dashboards and user workflows </span>
+            </div>
+          </div>
+          <div class="hero-meta"> A multidisciplinary engineering practice · Bengaluru, India 
+          </div>
+        </div>
+      </div>
+      <section id="about">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Profile 
+              </div>
+              <h2> Engineering across disciplines 
+              </h2>
+            </div>
+            <p> I enjoy research-led engineering and turnkey development, carrying ideas from early investigation through design, integration and working prototypes. 
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="panel">
+              <p> My work spans embedded hardware design, custom PCBs, firmware integration, industrial communication and application software. At Kraya Tech, I contribute to complete product development, connecting device hardware with AI services, monitoring platforms and operator interfaces. 
+              </p>
+              <p> At PES University, I mentored students in project development and research, including work on a patent application that is currently pending. At Kraya Tech, I guide interns through building and testing engineering solutions. 
+              </p>
+            </div>
+            <div class="facts">
+              <div class="fact"><strong> End-to-end </strong><span> Hardware through application layer </span>
+              </div>
+              <div class="fact"><strong> Embedded </strong><span> Firmware, interfaces and validation </span>
+              </div>
+              <div class="fact"><strong> Software </strong><span> Desktop tools, APIs and dashboards </span>
+              </div>
+              <div class="fact"><strong> Research </strong><span> Applied machine learning systems </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="capabilities">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Capabilities 
+              </div>
+              <h2> Technical capabilities 
+              </h2>
+            </div>
+            <p> Core areas across my engineering work. 
+            </p>
+          </div>
+          <div class="skills">
+            <div class="skill">
+              <h3> Electronics & PCB 
+              </h3>
+              <p> Component selection, schematic design, PCB layout, power circuits, bring-up and validation. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> Embedded systems & firmware 
+              </h3>
+              <p> Microcontroller systems, peripheral integration, firmware development, connectivity and debugging. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> Software & backend 
+              </h3>
+              <p> Python applications, REST endpoints, local data storage, service integration and desktop software. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> Web dashboards 
+              </h3>
+              <p> Browser based monitoring interfaces, charts, operator workflows and responsive project UIs. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> AI & machine learning 
+              </h3>
+              <p> Speech and language model integration, computer vision classification and prediction experiments. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> Mechanical design & fabrication 
+              </h3>
+              <p> Enclosure and component design, CAD modelling and 3D printing for functional prototypes. 
+              </p>
+            </div>
+            <div class="skill">
+              <h3> Testing & documentation 
+              </h3>
+              <p> Hardware debugging, functional checks, validation notes, user guidance and deployment documentation. 
+              </p>
+            </div>
+          </div>
+          <div class="panel" style="margin-top:14px"><b> Microcontroller Platforms & Embedded Ecosystem </b>
+            <p style="margin:7px 0 0"> I have developed with ESP32-family devices, ESP32-CAM, ATmega328P, ARM Cortex-M, STM32 and NXP platforms, adapting the hardware to each project’s needs. 
+            </p>
+          </div>
+          <div class="panel" style="margin-top:14px">
+            <div class="kicker"> How I work 
+            </div>
+            <p style="margin:7px 0 0"> I adapt quickly to new tools and changing requirements, communicate clearly with teammates and stakeholders, and pay close attention to details that affect reliability. I enjoy untangling difficult problems, exploring fresh approaches and helping a team move from an initial idea to a working result. 
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Professional projects 
+              </div>
+              <h2> Product development at Kraya Tech 
+              </h2>
+            </div>
+            <p> Selected products and engineering systems developed at Kraya Tech. 
+            </p>
+          </div>
+          <div class="project-list">
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Kraya Tech · Product 
+                </div><small> AI-enabled device </small>
+              </div>
+              <div>
+                <h3> AI Story Box 
+                </h3>
+                <p> A voice-driven storytelling product combining custom embedded hardware with a server-based speech and generative AI pipeline. The device captures audio, sends it for transcription and story generation, then streams spoken playback. 
+                </p>
+                <div class="tags"><span class="tag"> Custom PCB </span><span class="tag"> ESP32 </span><span class="tag"> I²S audio </span><span class="tag"> FastAPI </span><span class="tag"> Whisper · Llama · Piper </span>
+                </div>
+                <div class="project-detail"> Work spans microphone and speaker integration, power and charging electronics, firmware connectivity, device provisioning and backend integration. 
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Kraya Tech · Air Force 
+                </div><small> Fault Information System </small>
+              </div>
+              <div>
+                <h3> Workstation Fault Monitoring System 
+                </h3>
+                <p> A 32-workstation fault monitoring and acknowledgement system for Air Force Chimney Hills. Hardware nodes report events to a local web application, where operators can monitor status, manage alarms and review incident history. 
+                </p>
+                <div class="tags"><span class="tag"> ATmega328P nodes </span><span class="tag"> Flask </span><span class="tag"> SQLite </span><span class="tag"> Live dashboard </span><span class="tag"> Custom interface hardware </span>
+                </div>
+                <div class="project-detail"> The software includes event logging, user workflows, graphs and CSV export. Dashboard state follows device confirmation so it reflects reported hardware actions. 
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Kraya Tech · Air Force 
+                </div><small> Industrial monitoring </small>
+              </div>
+              <div>
+                <h3> DG Monitoring & Predictive Analysis 
+                </h3>
+                <p> A web based diesel generator monitoring platform for multi-generator installations. It polls controller data over Modbus TCP, stores historical readings, evaluates threshold alarms and presents generator status through browser dashboards. 
+                </p>
+                <div class="tags"><span class="tag"> Modbus TCP </span><span class="tag"> Python </span><span class="tag"> SQLite </span><span class="tag"> Analytics </span><span class="tag"> Web dashboard </span>
+                </div>
+                <div class="project-detail"> The system brings together trend analysis, alarm acknowledgement and reset workflows, runtime status and data export. Built as a pilot-stage implementation, with further hardening planned for deployment. 
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Kraya Tech · Air Force 
+                </div><small> Development build </small>
+              </div>
+              <div>
+                <h3> Earth Infrastructure Improvement System (EIIS) 
+                </h3>
+                <p> An online earth resistance monitoring and control system concept with a local dashboard, measurement history, alarm handling and threshold-driven treatment control. 
+                </p>
+                <div class="tags"><span class="tag"> FastAPI </span><span class="tag"> Modbus TCP </span><span class="tag"> SQLite </span><span class="tag"> Monitoring UI </span><span class="tag"> Windows application </span>
+                </div>
+                <div class="project-detail"> The development build includes simulated Modbus validation, authentication, local data management and a monitoring dashboard. Physical equipment validation is a next step. 
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="research">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Applied research 
+              </div>
+              <h2> Cocoon sorting research 
+              </h2>
+            </div>
+            <p> Applied research developed with PES University for the Central Silk Board. 
+            </p>
+          </div>
+          <div class="project-list">
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> PES University · Central Silk Board 
+                </div><small> IEEE 3ICT · 2024 </small>
+              </div>
+              <div>
+                <h3> Real-Time Silkworm Cocoon Segregator 
+                </h3>
+                <p> An ESP32-CAM based embedded vision system using Edge ML (MobileNetV2-FOMO) to classify oval and dumbbell shaped cocoons for automated segregation. 
+                </p>
+                <div class="tags"><span class="tag"> Computer vision </span><span class="tag"> Edge ML </span><span class="tag"> ESP32-CAM </span><span class="tag"> Embedded automation </span>
+                </div>
+                <div class="project-detail"><a href="https://ieeexplore.ieee.org/document/10824321" target="_blank" rel="noopener"> View 3ICT paper on IEEE Xplore ↗ </a>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> PES University · Central Silk Board 
+                </div><small> IEEE NMITCON · 2025 </small>
+              </div>
+              <div>
+                <h3> Low-Cost Cocoon Sorting Machine 
+                </h3>
+                <p> A multi-sensor sorting prototype using decision tree and neural network models with embedded camera and sensing hardware to identify defective cocoons, including double, flimsy, uzi and stained classes. 
+                </p>
+                <div class="tags"><span class="tag"> Machine learning </span><span class="tag"> Decision tree </span><span class="tag"> Neural network </span><span class="tag"> ESP32 family </span><span class="tag"> Multi-sensor system </span>
+                </div>
+                <div class="project-detail"> This work received the Best Paper Award at NMITCON 2025. <a href="https://ieeexplore.ieee.org/document/11188162" target="_blank" rel="noopener"> View NMITCON paper on IEEE Xplore ↗ </a>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Accepted · ICCCMLA 2026 
+                </div><small> Central Silk Board · PES University </small>
+              </div>
+              <div>
+                <h3> Design and Development of a Decision Tree Classifier-based Cocoon Sorting System 
+                </h3>
+                <p> A low-cost, real-time cocoon sorting system using a decision tree classifier deployed on an ESP32. The paper describes classification of good and defective cocoons to support sorting at reeling centres. 
+                </p>
+                <div class="tags"><span class="tag"> Accepted for publication </span><span class="tag"> Decision tree </span><span class="tag"> ESP32 </span><span class="tag"> Real-time sorting </span>
+                </div>
+                <div class="project-detail"> The paper reports a build cost of $180, 593 ms classification time per cocoon and peak recognition accuracy of 100%. The IEEE Xplore listing is pending. <a href="Published Paper/ICCCMLA-26 Design_and_Development_of_a_Decision_Tree_Classifier-based_Cocoon_Sorting_System.pdf" target="_blank" rel="noopener"> Read accepted paper (PDF) ↗ </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="hobby">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Personal work 
+              </div>
+              <h2> Hobby projects 
+              </h2>
+            </div>
+            <p> Independent projects developed for exploration and learning. 
+            </p>
+          </div>
+          <div class="project-list">
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Hobby · Software 
+                </div><small> Machine learning </small>
+              </div>
+              <div>
+                <h3> Crop Yield Prediction 
+                </h3>
+                <p> A Streamlit application for exploring crop yield estimates from regional agricultural data. The project includes data preparation and separate Random Forest, Linear Regression, Gradient Boosting and ANN model training flows, plus a comparison UI. 
+                </p>
+                <div class="tags"><span class="tag"> Python </span><span class="tag"> Streamlit </span><span class="tag"> scikit-learn </span><span class="tag"> TensorFlow </span><span class="tag"> Pandas </span>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <div class="project-aside">
+                <div class="status"> Hobby · Desktop 
+                </div><small> Music reactive lighting </small>
+              </div>
+              <div>
+                <h3> Sweety Automation for Rooms & Labs 
+                </h3>
+                <p> A voice-controlled room and lab automation system built as a local alternative to cloud voice assistants. Instead of saying “Hey Alexa,” I use the custom “Hey Sweety” wake word to control lighting and connected functions. Music-reactive lighting is one feature within the wider automation system. 
+                </p>
+                <div class="tags"><span class="tag"> Wake-word voice control </span><span class="tag"> MCU-based hardware </span><span class="tag"> Isolated MOSFET drivers </span><span class="tag"> Room & lab automation </span><span class="tag"> Music sync </span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="mentoring">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Mentoring 
+              </div>
+              <h2> Helping teams build confidence 
+              </h2>
+            </div>
+            <p> I enjoy making engineering knowledge practical and approachable. 
+            </p>
+          </div>
+          <div class="panel">
+            <p> I have mentored students at PES University on project development and research work, including involvement in a patent application that is currently pending. At Kraya Tech, I support interns as they build and test engineering solutions. My approach is hands-on: clarify the problem, work through design choices together, and learn from the prototype. 
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Background 
+              </div>
+              <h2> Experience & education 
+              </h2>
+            </div>
+            <p> Professional history and education across embedded hardware, firmware and product development. 
+            </p>
+          </div>
+          <div class="timeline">
+            <div class="panel">
+              <div class="role">
+                <h3> Embedded Systems Engineer 
+                </h3>
+                <div class="org"> Kraya Tech · Bengaluru · Feb 2026 – Present 
+                </div>
+                <p> End-to-end embedded and AI-enabled product development, hardware architecture, custom PCBs, firmware integration and validation. 
+                </p>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="role">
+                <h3> Research Assistant 
+                </h3>
+                <div class="org"> CORI · Apr 2024 – Feb 2026 
+                </div>
+                <p> Embedded hardware solutions, prototype PCB development, interface validation and technical documentation. 
+                </p>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="role">
+                <h3> Graduate Apprentice Trainee 
+                </h3>
+                <div class="org"> Bharat Electronics Limited · Jan 2023 – Jan 2024 
+                </div>
+                <p> Embedded hardware development, system integration, testing and documentation for Smart City and Homeland Security product environments. 
+                </p>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="role">
+                <h3> Embedded Engineer Trainee 
+                </h3>
+                <div class="org"> MifraTech · Jan 2022 – Apr 2022 
+                </div>
+                <p> Embedded circuits, power supplies, PCB support, board bring-up, debugging and functional testing. 
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="education">
+            <div class="edu"><b> B.E. · Electronics and Communication Engineering </b><span> Sai Vidya Institute of Technology · 2022 </span>
+            </div>
+            <div class="edu"><b> PG Diploma · K-VLSI </b><span> IIIT Bangalore · 2024 </span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="kicker"> Contact 
+              </div>
+              <h2> Let’s talk engineering. 
+              </h2>
+            </div>
+            <p> For embedded systems, electronics, product development and software integration opportunities. 
+            </p>
+          </div>
+          <div class="contact">
+            <div class="contact-box">
+              <h3> Get in touch 
+              </h3>
+              <p> I’m interested in engineering roles and collaborations involving embedded systems and complete product development. 
+              </p>
+              <div class="contact-links"><a class="btn primary" href="mailto:dheerajgchakrasali@gmail.com"> Email Dheeraj ↗ </a><a class="btn" href="Dheeraj_Resume.pdf" download> Resume PDF ↓ </a>
+              </div>
+            </div>
+            <div class="panel">
+              <h3> Professional profile 
+              </h3>
+              <p class="contact-meta"> LinkedIn: <b> dheerajgchakrasali </b>
+              </p>
+              <p class="contact-meta"> Bengaluru, India 
+              </p>
+              <p class="contact-meta"> Selected research papers are available below. 
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap"> © <span id="year"></span> Dheeraj G Chakrasali · Electronics, Embedded Systems & Product Development <span class="ai-note"> AI-built webpage </span>
+      </div>
+    </footer>
+    <script> document.getElementById('year').textContent=new Date().getFullYear(); 
+    </script>
+  </body>
+</html>
